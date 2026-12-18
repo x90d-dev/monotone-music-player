@@ -1,5 +1,20 @@
-&lt;div align=&quot;center&quot;&gt;
-  &lt;img src=&quot;assets/images/logo.png&quot; alt=&quot;Monoton Logo&quot; width=&quot;96&quot; /&gt;
+<p align="center">
+  <img src="logo.png" alt="MONOTONE Logo" width="96" />
+</p>
+
+<h1 align="center">MONOTONE</h1>
+
+<p align="center">
+  Pemutar musik lokal lintas platform berbasis Flutter dengan lirik tersinkronisasi, pemrosesan efek audio real-time, asisten suara, dan backend pengunduh opsional.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-3.x-161B26?style=flat-square&logo=flutter&logoColor=F0A840" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-%3E%3D3.3.0-161B26?style=flat-square&logo=dart&logoColor=F0A840" alt="Dart" />
+  <img src="https://img.shields.io/badge/Python-Backend%20Optional-161B26?style=flat-square&logo=python&logoColor=F0A840" alt="Python" />
+  <img src="https://img.shields.io/badge/Platforms-Android%20%7C%20Windows%20%7C%20Web-161B26?style=flat-square" alt="Platforms" />
+  <img src="https://img.shields.io/badge/License-MIT-161B26?style=flat-square" alt="MIT License" />
+</p>
 
   # MONOTONE
   Pemutar musik lokal lintas platform berbasis Flutter dengan lirik tersinkronisasi, pemrosesan efek audio real-time, asisten suara, dan backend pengunduh opsional.
