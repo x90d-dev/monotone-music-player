@@ -16,22 +16,21 @@
   <img src="https://img.shields.io/badge/License-MIT-161B26?style=flat-square" alt="MIT License" />
 </p>
 
-  # MONOTONE
-  Pemutar musik lokal lintas platform berbasis Flutter dengan lirik tersinkronisasi, pemrosesan efek audio real-time, asisten suara, dan backend pengunduh opsional.
 
-  
-  
-  
-  
-&lt;/div&gt;
 
----
+# MONOTONE
+
+Pemutar musik lokal lintas platform berbasis Flutter dengan lirik tersinkronisasi, pemrosesan efek audio real-time, asisten suara, dan backend pengunduh opsional.
+
+
+
+
+
+
 
 ## Ringkasan
 
-Monoton dirancang untuk pemutaran audio lokal yang rapi dan fleksibel di Android, Windows, dan Web (Edge/PWA). Antarmuka mengusung palet *obsidian* gelap dengan aksen *amber gold*, dilengkapi kontrol DSP native per platform, ekstraksi metadata tanpa dependensi native, serta integrasi lirik tersinkronisasi dari LRCLIB.
-
----
+MONOTONE dirancang untuk pemutaran audio lokal yang rapi dan fleksibel di Android, Windows, dan Web (Edge/PWA). Antarmuka mengusung palet *obsidian* gelap dengan aksen *amber gold*, dilengkapi kontrol DSP native per platform, ekstraksi metadata tanpa dependensi native, serta integrasi lirik tersinkronisasi dari LRCLIB.
 
 ## Fitur Utama
 
@@ -59,8 +58,6 @@ Monoton dirancang untuk pemutaran audio lokal yang rapi dan fleksibel di Android
 - **Backend pengunduh lokal** (`backend/monoton_server.py`) menggunakan `yt-dlp`, `mutagen`, dan iTunes API untuk mengambil metadata serta menyematkan *cover art* ke tag ID3 MP3.
 - Dukungan pencarian langsung sisi klien menggunakan `youtube_explode_dart`.
 
----
-
 ## Teknologi
 
 | Lapisan | Teknologi |
@@ -71,8 +68,6 @@ Monoton dirancang untuk pemutaran audio lokal yang rapi dan fleksibel di Android
 | Penyimpanan Lokal | `shared_preferences`, `path_provider`, `file_picker` |
 | Backend Opsional | Python HTTP (`ThreadingHTTPServer`), `yt-dlp`, `mutagen`, `requests` |
 | Build & Ikon | `flutter_launcher_icons`, PowerShell Android patcher |
-
----
 
 ## Struktur Proyek
 
@@ -102,10 +97,9 @@ monoton/
 │   └── manifest.json              # Konfigurasi PWA
 ├── build_app.bat                  # Skrip build release interaktif (Windows / APK / Web)
 ├── uji_edge.bat                   # Skrip pengujian cepat di Microsoft Edge + backend lokal
+├── logo.png                       # Logo utama di root repositori
 └── pubspec.yaml                   # Konfigurasi paket dan flutter_launcher_icons
 ```
-
----
 
 ## Memulai
 
@@ -117,15 +111,19 @@ monoton/
 ### Menjalankan Secara Cepat (Windows)
 
 1. **Uji di Microsoft Edge (termasuk backend lokal):**
+
    ```bat
    uji_edge.bat
    ```
+
    Skrip ini akan menyiapkan environment virtual Python di `backend\.venv`, menjalankan `monoton_server.py` di `http://127.0.0.1:8765`, mengunduh paket Flutter, lalu membuka aplikasi di Edge pada port `8080`. Jika Python tidak ditemukan, aplikasi tetap berjalan dalam mode offline/lokal.
 
 2. **Build Aplikasi Release:**
+
    ```bat
    build_app.bat
    ```
+
    Pilih target build:
    - `[1]` Windows Desktop (`build\windows\x64\runner\Release\monoton.exe`)
    - `[2]` Android APK (`build\app\outputs\flutter-apk\app-release.apk`)
@@ -153,8 +151,6 @@ python backend/monoton_server.py
 flutter run -d edge --web-port=8080
 ```
 
----
-
 ## Referensi API Backend Lokal
 
 Backend berjalan secara default di `http://127.0.0.1:8765` dan mengaktifkan header CORS untuk integrasi dengan client Web.
@@ -168,15 +164,12 @@ Backend berjalan secara default di `http://127.0.0.1:8765` dan mengaktifkan head
 | `GET` | `/files/<filename>` | Streaming file audio dari direktori unduhan (`Accept-Ranges: bytes`) |
 | `GET` | `/music/<rel_path>` | Streaming file audio dari direktori musik lokal pengguna (`Accept-Ranges: bytes`) |
 
----
-
 ## Catatan
 
-- Fitur pencarian dan pengunduhan audio melalui `yt-dlp` maupun `youtube_explode_dart` disediakan untuk keperluan penggunaan pribadi dan pengelolaan pustaka audio lokal. Pastikan penggunaan mematuhi ketentuan layanan platform sumber dan hak cipta yang berlaku.
-- Aplikasi ini tidak menyertakan lisensi khusus pada arsip sumber; tambahkan file `LICENSE` sesuai kebutuhan sebelum distribusi publik.
+Fitur pencarian dan pengunduhan audio melalui `yt-dlp` maupun `youtube_explode_dart` disediakan untuk keperluan penggunaan pribadi dan pengelolaan pustaka audio lokal. Pastikan penggunaan mematuhi ketentuan layanan platform sumber dan hak cipta yang berlaku.
 
----
+## Lisensi & Pemelihara
 
-## Pemelihara
+Dirilis di bawah lisensi **MIT** (lihat file [LICENSE](https://www.google.com/search?q=LICENSE)).
 
-Dikembangkan oleh [x90d](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fx90d).
+Dikembangkan oleh [x90d-dev](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fx90d-dev).
