@@ -1,0 +1,49 @@
+name: monoton
+description: Monoton - Pemutar Musik Lokal & Agen Suara Cerdas dengan Mode Slowed + Reverb, Ekstraksi Metadata Cover Art, dan Acak Dinamis.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.1.0
+  speech_to_text: ^7.0.0
+  file_picker: ^10.1.2
+  http: ^1.2.2
+  provider: ^6.1.2
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.5
+  youtube_explode_dart: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+  web:
+    generate: true
+    image_path: "assets/images/logo.png"
+    background_color: "#0D0D0F"
+    theme_color: "#E87A3D"
+  windows:
+    generate: true
+    image_path: "assets/images/logo.png"
+    icon_size: 256
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - assets/audio/wake_greeting.mp3
+    - assets/audio/downloading.mp3
+    - assets/audio/download_complete.mp3
+    - assets/audio/not_found.mp3
+    - assets/audio/mode_slowed.mp3
