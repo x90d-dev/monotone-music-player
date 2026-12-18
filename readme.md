@@ -1,7 +1,7 @@
 &lt;div align=&quot;center&quot;&gt;
   &lt;img src=&quot;assets/images/logo.png&quot; alt=&quot;Monoton Logo&quot; width=&quot;96&quot; /&gt;
 
-  # Monoton
+  # MONOTONE
 
   Pemutar musik lokal lintas platform berbasis Flutter dengan lirik tersinkronisasi, pemrosesan efek audio real-time, asisten suara, dan backend pengunduh opsional.
 
